@@ -1,0 +1,24 @@
+{
+  "name": "opencode-ollama-small-model-plugin",
+  "version": "1.0.0",
+  "description": "Forces small_model to track the active Ollama model's id so auxiliary prompts (title generation, etc.) stay on Ollama end-to-end. No-op for non-Ollama providers.",
+  "license": "MIT",
+  "type": "module",
+  "files": [
+    "ollama-small-model.ts"
+  ],
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "ollama",
+    "small-model",
+    "title-generation"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@opencode-ai/plugin": "*",
+    "typescript": "^5.4.0"
+  }
+}
